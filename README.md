@@ -16,7 +16,7 @@ This repository hosts the static project website, analysis code, locked experime
 | `index.html`, `styles.css`, `script.js` | Static project website (no build step or external CSS library required). |
 | `project-data.js` | Research narrative, dataset audit, progress log, file links, and 21 references. |
 | `results-data.js`, `final-data.js`, `figures-data.js`, `map-data.js` | Generated data files for site tables, charts, confusion matrices, and the Thailand province map. |
-| `assets/deliverables/` | Final IEEE paper (`Team_AHT_ICT324_Final_Paper.pdf`) and final presentation slides (`Team_AHT_ICT324_Final_Slides.pdf`). |
+| `assets/deliverables/` | Final IEEE paper (`Team_AHT_ICT324_Final_Paper.pdf`), final presentation slides (`Team_AHT_ICT324_Final_Slides.pdf`), and A1 research poster (`Team_AHT_ICT324_Final_Poster.pdf`). |
 | `assets/` | Public project proposal (`Project-Proposal-Public.pdf`, student IDs removed), kickoff slides, and course brief. |
 | `analysis/` | Python analysis scripts (`analysis/code/`), reproduction guide (`analysis/README.md`), dataset audit and download links (`analysis/DATA.md`, `analysis/data-manifest.csv`), and locked results (`analysis/results/`, `analysis/results_recheck/`). |
 

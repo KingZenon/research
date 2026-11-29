@@ -4,7 +4,7 @@
  * See README.md for the exact update steps and file locations.
  */
 window.PROJECT_DATA = {
-  lastUpdated: "28 November 2026",
+  lastUpdated: "29 November 2026",
   teamName: "Team AHT",
 
   // Short related-work items and cleaning steps (one line each).
@@ -522,6 +522,11 @@ window.PROJECT_DATA = {
     "label": "Final presentation slides",
     "path": "assets/deliverables/Team_AHT_ICT324_Final_Slides.pdf",
     "type": "SLIDES"
+  },
+  {
+    "label": "Final research poster (A1 PDF)",
+    "path": "assets/deliverables/Team_AHT_ICT324_Final_Poster.pdf",
+    "type": "POSTER"
   }
 ],
 
