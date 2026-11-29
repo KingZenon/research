@@ -6,4 +6,3 @@ lightgbm==4.7.0
 imbalanced-learn==0.14.2
 shapely==2.2.0
 matplotlib==3.11.2
-python-docx==1.2.0

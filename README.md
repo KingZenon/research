@@ -40,7 +40,7 @@ node check-site.js
 
 ## Reproducing the Experiments
 
-See [analysis/README.md](analysis/README.md) for full environment setup and step-by-step commands to reproduce the temporal cross-validation, SMOTE-NC and nested tuning runs, UK STATS19 replication, motorcycle subset, single-shot 2026 test evaluation, post hoc robustness re-check, and generated site/paper outputs.
+See [analysis/README.md](analysis/README.md) for full environment setup and step-by-step commands to reproduce the temporal cross-validation, SMOTE-NC and nested tuning runs, UK STATS19 replication, motorcycle subset, single-shot 2026 test evaluation, post hoc robustness re-check, and generated site outputs.
 
 ## Privacy Note
 
